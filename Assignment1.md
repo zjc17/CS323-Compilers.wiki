@@ -30,7 +30,7 @@ It should be 5 tokens. (`keyword`, `id`, `=`, `*`, and termination `;` )
 2. n - 1
 3. 1
 4. 1
-5. When m < 0, it's 1. When m = n, it's 0.
+5. When m < n, it's 1. When m = n, it's 0.
 6. (1+n)*n/2 + 1
 7. 2^n
 
@@ -39,8 +39,8 @@ It should be 5 tokens. (`keyword`, `id`, `=`, `*`, and termination `;` )
 > Describe the languages denoted by the following regular expressions:
 > ![](https://image-hosting.zhangjc.tech/ghost/content/images/2020/09/%E5%9B%BE%E7%89%87.png)
 
-1. The concatenation of any number of string which starts with any number of `a` and end with any number of `b`.
-2. The concatenation of any string which consists of any number of `a` **or** `b`, one character `a` and a string which length is 2 and consists of `a` or `b`.
+1. All strings consisting of  `a` and `b`.
+2. All strings consisting of `a` and `b`, and the last third digit is `a`.
 3. Using any length of string which consists of only `a` to split the string `bbb`(any can be at the both end).
 
 ## Exercise 4
@@ -51,9 +51,9 @@ It should be 5 tokens. (`keyword`, `id`, `=`, `*`, and termination `;` )
 >  2. All strings of a’s and b’s that start with a and end with b.  [10 points]
 >  3. All strings of lowercase letters that contain the five vowels in order.  [10 points]
 
-1. `86\-0755\-[1-9][0-9]{7}`
-2. `a[ab]*b`
-3. `[a-z]*aeiou[a-z]*`
+1. `86-0755-[1-9][0-9]{7}`
+2. `a(a|b)*b`
+3. `[a-z^aeiou]*a[a-z^aeiou]*e[a-z^aeiou]*i[a-z^aeiou]*o[a-z^aeiou]*u[a-z^aeiou]*`
 
 ### Optional Exercises 1
 

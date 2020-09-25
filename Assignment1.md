@@ -52,8 +52,13 @@ It should be 5 tokens. (`keyword`, `id`, `=`, `*`, and termination `;` )
 >  3. All strings of lowercase letters that contain the five vowels in order.  [10 points]
 
 1. `86-0755-[1-9][0-9]{7}`
+
 2. `a(a|b)*b`
-3. `[a-z^aeiou]*a[a-z^aeiou]*e[a-z^aeiou]*i[a-z^aeiou]*o[a-z^aeiou]*u[a-z^aeiou]*`
+
+3. ```
+   letters_ -> [b-df-hj-np-tv-z]*
+   letters_aletters_eletters_iletters_oletters_uletters_
+   ```
 
 ### Optional Exercises 1
 
@@ -62,6 +67,4 @@ It should be 5 tokens. (`keyword`, `id`, `=`, `*`, and termination `;` )
 > [Hint:  You may draw an NFA for the language and convert the NFA to regular definitions.]
 
 `(a(bc|cb))|(b(ac|ca))|(c(ab|ba))`
-
-
 

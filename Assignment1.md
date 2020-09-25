@@ -17,7 +17,7 @@ It should be 7 tokens. (1 `keyword`, 3 `id`, 1 `=`, 1 `*`, and 1 termination `;`
 ## Exercise 2
 
 > In a string of length n(n >0), how many of the following are there?
-> 
+>
 > 1. Prefixes [5 points]
 > 2. Proper prefixes [5 points]
 > 3. Prefixes of length m(0< m≤n) [5 points]
@@ -47,12 +47,14 @@ It should be 7 tokens. (1 `keyword`, 3 `id`, 1 `=`, 1 `*`, and 1 termination `;`
 
 >  Write regular definitions or regular expressions for the following languages.
 >
-> 1. All strings representing valid telephone numbers in Shenzhen. A valid telephone number contains the country code (86), a hyphen, the area code 0755, another hyphen, and eight digits where the first one cannot be zero (e.g., 86-0755-88015159).  [10 points]
-> 2. All strings of a’s and b’s that start with a and end with b.  [10 points]
-> 3. All strings of lowercase letters that contain the five vowels in order.  [10 points]
+>  1. All strings representing valid telephone numbers in Shenzhen. A valid telephone number contains the country code (86), a hyphen, the area code 0755, another hyphen, and eight digits where the first one cannot be zero (e.g., 86-0755-88015159).  [10 points]
+>  2. All strings of a’s and b’s that start with a and end with b.  [10 points]
+>  3. All strings of lowercase letters that contain the five vowels in order.  [10 points]
 
 1. `86-0755-[1-9][0-9]{7}`
+
 2. `a(a|b)*b`
+
 3. ```
    letters_ -> [b-df-hj-np-tv-z]*
    letters_aletters_eletters_iletters_oletters_uletters_
@@ -64,5 +66,5 @@ It should be 7 tokens. (1 `keyword`, 3 `id`, 1 `=`, 1 `*`, and 1 termination `;`
 >
 > [Hint:  You may draw an NFA for the language and convert the NFA to regular definitions.]
 
-`(a(bc|cb))|(b(ac|ca))|(c(ab|ba))|(a(b|c))|(b|(a|c))|(c|(a|b))|(a|b|c)|\epsilon`
+`(a(bc|cb))|(b(ac|ca))|(c(ab|ba))|(a(b|c))|(b|(a|c))|(c|(a|b))|(a|b|c)`
 

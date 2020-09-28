@@ -66,5 +66,11 @@ It should be 7 tokens. (1 `keyword`, 3 `id`, 1 `=`, 1 `*`, and 1 termination `;`
 >
 > [Hint:  You may draw an NFA for the language and convert the NFA to regular definitions.]
 
-`(a(bc|cb))|(b(ac|ca))|(c(ab|ba))|(a(b|c))|(b|(a|c))|(c|(a|b))|(a|b|c)`
+`(a(bc|cb))|(b(ac|ca))|(c(ab|ba))|(a(b|c))|(b(a|c))|(c(a|b))|(a|b|c)`
+
+Enumerate all possible strings with different with regex:
+
+1. For length 3: `(a(bc|cb))|(b(ac|ca))|(c(ab|ba))`
+2. For length 2: `(a(b|c))|(b(a|c))|(c(a|b))`
+3. For length 1: `(a|b|c)`
 
